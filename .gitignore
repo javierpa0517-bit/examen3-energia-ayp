@@ -1,0 +1,40 @@
+# --- Compilacion del nucleo C++ ---
+# Los objetos y el ejecutable se regeneran con "mingw32-make"; no deben
+# versionarse porque son binarios que dependen del compilador de cada maquina.
+core/obj/*.o
+core/obj/*.d
+core/bin/*.exe
+core/bin/*.out
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.lib
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- Salidas de la aplicacion ---
+# La carpeta se conserva (por el .gitkeep) pero no lo que la app exporte.
+salidas/*
+!salidas/.gitkeep
+
+# --- Documentos generados ---
+# Los PDF se regeneran desde los .md, que si estan versionados.
+docs/*.pdf
+
+# --- Configuracion local de herramientas ---
+.claude/
+.vscode/
+.idea/
+
+# --- Sistema operativo ---
+Thumbs.db
+desktop.ini
+.DS_Store
