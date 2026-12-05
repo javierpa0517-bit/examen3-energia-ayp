@@ -38,3 +38,6 @@ docs/*.pdf
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# --- Material personal de estudio: NO se entrega ---
+docs/
