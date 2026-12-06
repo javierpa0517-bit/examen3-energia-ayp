@@ -118,7 +118,7 @@ Pulse «Cargar CSV...» y elija un archivo de la carpeta `data/`. A la derecha
 aparecen las dimensiones de la tabla. Escriba Δt en horas y la tarifa en
 COP/kWh.
 
-!\[Cargar datos](manual/01\_cargar.png)
+![Cargar datos](manual/01/01/_cargar.png)
 
 ### Paso 2 · Elegir qué analizar
 
@@ -126,14 +126,14 @@ El panel 2 muestra la correspondencia entre índice y nombre de equipo: es la
 referencia para escribir los índices. En el panel 3 se elige uno de los tres
 modos de selección y se llenan sus campos.
 
-!\[Selección](manual/02\_seleccion.png)
+![Selección](manual/02/_seleccion.png)
 
 ### Paso 3 · Ejecutar y leer los resultados
 
 Pulse «▶ Ejecutar núcleo C++». Aparecen la submatriz seleccionada, la energía
 de cada equipo, los totales y la gráfica de potencia por intervalo.
 
-!\[Resultados](manual/03\_resultados.png)
+![Resultados](manual/03/_resultados.png)
 
 ### Paso 4 · Comparar dos selecciones
 
@@ -141,19 +141,12 @@ Ejecute una selección y pulse «Guardar como A»; cambie de criterio, ejecute d
 nuevo y pulse «Guardar como B». Luego «Comparar A vs B» abre una ventana con
 las dos lado a lado y su diferencia.
 
-!\[Comparación](manual/04\_comparacion.png)
+![Comparación](manual/04/comparacion.png)
 
 ### Paso 5 · Exportar
 
 «Exportar JSON» guarda la selección y el resultado completo; «Exportar CSV»
-guarda una tabla legible en Excel. Ambos van a la carpeta `salidas/`.
-```
-También, en la sección de requisitos, añade la línea del `requirements.txt`:
-```markdown
-pip install -r requirements.txt
-```
-
-
+guarda una tabla legible en Excel. Ambos van a la carpeta `salidas/`
 
 Flujo de uso:
 
