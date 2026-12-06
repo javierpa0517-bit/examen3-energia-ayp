@@ -35,8 +35,10 @@ Instalación del compilador en Windows:
 winget install BrechtSanders.WinLibs.POSIX.UCRT
 ```
 
-O instalar desde
-pip install -r requirements.txt
+Instalación de dependencias:
+```bash
+ pip install -r requirements.txt
+ ```
 
 Después de instalarlo hay que **cerrar y volver a abrir la terminal** para que
 tome el PATH nuevo. Dependencias de Python:
