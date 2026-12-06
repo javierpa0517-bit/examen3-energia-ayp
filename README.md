@@ -35,6 +35,9 @@ Instalación del compilador en Windows:
 winget install BrechtSanders.WinLibs.POSIX.UCRT
 ```
 
+O instalar desde
+pip install -r requirements.txt
+
 Después de instalarlo hay que **cerrar y volver a abrir la terminal** para que
 tome el PATH nuevo. Dependencias de Python:
 
@@ -105,6 +108,52 @@ Debe imprimir `"energia_total_kwh": 1.2` y `"costo_total_cop": 960`.
 ```bash
 python app/main.py
 ```
+## 4.1 Manual de uso
+
+La ventana está numerada del 1 al 6 en el orden en que se usa.
+
+### Paso 1 · Cargar los datos
+
+Pulse «Cargar CSV...» y elija un archivo de la carpeta `data/`. A la derecha
+aparecen las dimensiones de la tabla. Escriba Δt en horas y la tarifa en
+COP/kWh.
+
+!\[Cargar datos](manual/01\_cargar.png)
+
+### Paso 2 · Elegir qué analizar
+
+El panel 2 muestra la correspondencia entre índice y nombre de equipo: es la
+referencia para escribir los índices. En el panel 3 se elige uno de los tres
+modos de selección y se llenan sus campos.
+
+!\[Selección](manual/02\_seleccion.png)
+
+### Paso 3 · Ejecutar y leer los resultados
+
+Pulse «▶ Ejecutar núcleo C++». Aparecen la submatriz seleccionada, la energía
+de cada equipo, los totales y la gráfica de potencia por intervalo.
+
+!\[Resultados](manual/03\_resultados.png)
+
+### Paso 4 · Comparar dos selecciones
+
+Ejecute una selección y pulse «Guardar como A»; cambie de criterio, ejecute de
+nuevo y pulse «Guardar como B». Luego «Comparar A vs B» abre una ventana con
+las dos lado a lado y su diferencia.
+
+!\[Comparación](manual/04\_comparacion.png)
+
+### Paso 5 · Exportar
+
+«Exportar JSON» guarda la selección y el resultado completo; «Exportar CSV»
+guarda una tabla legible en Excel. Ambos van a la carpeta `salidas/`.
+```
+También, en la sección de requisitos, añade la línea del `requirements.txt`:
+```markdown
+pip install -r requirements.txt
+```
+
+
 
 Flujo de uso:
 
