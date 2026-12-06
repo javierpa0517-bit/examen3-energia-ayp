@@ -1,0 +1,15 @@
+﻿Criterio de seleccion;Corte filas [0:4:2] x columnas [0:3:1]
+Delta t (h);1
+Tarifa (COP/kWh);800
+
+Intervalo;A;B;C;P_i total (W)
+0;100;200;0;300
+2;0;300;100;400
+
+Equipo;Energia (kWh)
+A;0,1
+B;0,5
+C;0,1
+
+Energia total (kWh);0,7
+Costo total (COP);560

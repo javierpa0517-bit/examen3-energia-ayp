@@ -1,0 +1,15 @@
+﻿Criterio de seleccion;Máscara: potencia total de la fila >= 350 W (filas [1, 2]) x columnas [0, 1, 2]
+Delta t (h);1
+Tarifa (COP/kWh);800
+
+Intervalo;A;B;C;P_i total (W)
+1;200;100;50;350
+2;0;300;100;400
+
+Equipo;Energia (kWh)
+A;0,2
+B;0,4
+C;0,15
+
+Energia total (kWh);0,75
+Costo total (COP);600
